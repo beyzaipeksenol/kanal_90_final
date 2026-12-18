@@ -49,3 +49,13 @@ body{background:radial-gradient(ellipse at 50% 20%,#69635b,#302e2c 80%);min-heig
 @media (max-width:650px){
  body.ekle main#book, body.hakkinda main#book{min-height:760px;}
 }
+
+@media (max-width:650px){
+ .cover-top{flex-wrap:wrap;gap:4px;}
+ .cover-collage{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);}
+ .cover-collage>*{min-width:0;}
+ .cover-collage aside{overflow-wrap:anywhere;}
+ .cards .film{grid-template-columns:minmax(0,42%) minmax(0,1fr);}
+ .cards .film-body,.desk>*{min-width:0;}
+ .cards .film h2,.cards .film p{overflow-wrap:anywhere;}
+}
