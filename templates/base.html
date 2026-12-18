@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{% block title %}Kanal 90{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+    <script defer src="{{ url_for('static',filename='script.js') }}"></script>
+</head>
+
+<body class="{{ request.endpoint }}">
+    <header>
+        <div class="topline"><span>BAĞIMSIZ EKRAN DERGİSİ</span><span>SAYI 01 / 90’LAR + 2000’LER</span></div><a
+            class="brand" href="{{ url_for('index') }}">KANAL<span>90</span><small>ESKİ EKRAN REHBERİ</small></a>
+        <nav aria-label="Ana menü">{% for endpoint,label in [('index','Ana
+            Sayfa'),('icerikler','İçerikler'),('ekle','Ekle'),('hakkinda','Hakkında')] %}<a
+                href="{{ url_for(endpoint) }}" {% if request.endpoint==endpoint %}aria-current="page" {% endif %}>{{
+                label }}</a>{% endfor %}</nav>
+    </header>
+    <div class="book-wrap">
+        <main id="book">{% block content %}{% endblock %}</main>
+    </div>
+    <div class="page-controls"><a id="prev-page">← Önceki sayfa</a><span id="page-number"></span><a
+            id="next-page">Sonraki sayfa →</a></div>
+    <dialog id="detail"><button id="close-detail" aria-label="Kapat">×</button>
+        <div id="detail-body"></div>
+    </dialog>
+    <footer><b>KANAL 90</b><span> Ekran kapanır, hikâyeler kalır. / Sayı 01</span></footer>
+</body>
+
+</html>

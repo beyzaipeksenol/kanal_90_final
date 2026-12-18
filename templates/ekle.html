@@ -1,0 +1,17 @@
+{% extends 'base.html' %}{% block title %}Editör Masası | Kanal 90{% endblock %}{% block content %}<div
+    class="pagehead"><span class="eyebrow">DOSYA 03 / OKUR KATKISI</span>
+    <h1>Editör masası<span>.</span></h1>
+</div>
+<div class="desk">
+    <aside>
+        <h2>Bir hikâye daha.</h2>
+        <p>Hatırladığın yapımı arşivimize ekle. Başlık, kısa tanıtım ve yapım bilgilerini yaz.</p>
+        <div class="testbars"></div>
+    </aside>
+    <form id="ekle-form"><label for="baslik">01 / Başlık</label><input id="baslik" name="baslik" required><label
+            for="aciklama">02 / Akılda kalan özellikleri</label><textarea id="aciklama" name="aciklama" rows="5"
+            required></textarea><label for="bilgi">03 / Yıl · Dizi/Film · Tür</label><input id="bilgi" name="bilgi"
+            placeholder="2004 · Dizi · Komedi"><button type="submit">Arşive kaydet ↗</button>
+        <p id="mesaj" role="status"></p>
+    </form>
+</div>{% endblock %}

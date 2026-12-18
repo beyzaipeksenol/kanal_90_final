@@ -1,10 +1,23 @@
-<!doctype html>
-<html lang="tr">
-<head>
-    <meta charset="utf-8">
-    <title>Kanal 90</title>
-</head>
-<body>
-    <h1>Kanal 90</h1>
-</body>
-</html>
+{% extends 'base.html' %}{% block content %}
+<section class="mag-cover">
+    <div class="cover-top">NOSTALJİ ÖZEL SAYISI <span>NO. 01 • 1990–2009</span></div>
+    <div class="masthead">KANAL<span>90</span></div>
+    <div class="strap">ESKİ EKRAN REHBERİ • DİZİ • FİLM • HATIRALAR</div>
+    <div class="cover-collage">
+        <div id="feature" class="feature"></div>
+        <aside><b>EKRANIN<br>ALTIN<br>YILLARI!</b>
+            <p>Mahalleler, aileler ve unutulmaz hikâyeler</p>
+            <div class="testbars"></div><strong>{{ count }} YAPIM</strong>
+        </aside>
+    </div>
+    <div class="cover-bottom">
+        <h1>Bir zamanlar<br>ekranlarda!</h1>
+        <p>Eski Türk dizi ve filmlerini keşfetmek ya da yeniden izlemek isteyenler için.</p><a class="button"
+            href="/icerikler">Dergiyi aç →</a>
+    </div>
+    <div class="barcode"></div>
+</section>
+<div id="home-cards" hidden></div>
+<div id="years" hidden></div>
+<p id="home-status" role="status"></p>
+{% endblock %}

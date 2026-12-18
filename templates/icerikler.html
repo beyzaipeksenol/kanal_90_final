@@ -1,0 +1,12 @@
+{% extends 'base.html' %}{% block title %}Arşiv | Kanal 90{% endblock %}{% block content %}<div class="pagehead"><span
+        class="eyebrow">DOSYA 02 / EKRAN HAFIZASI</span>
+    <h1>Arşiv<span>.</span></h1>
+    <p>Unutulmaz yapımların dizini.</p>
+</div>
+<div class="searchpanel"><label for="arama">Başlığa göre ara</label>
+    <div class="search"><input id="arama" type="search" placeholder="Örn. Avrupa Yakası"><button
+            id="temizle">Temizle</button></div>
+    <p id="sayac" aria-live="polite">Yükleniyor…</p>
+</div>
+<p id="bos" hidden>Aradığın başlığa uygun içerik bulunamadı.</p>
+<div id="kartlar" class="cards"></div>{% endblock %}
