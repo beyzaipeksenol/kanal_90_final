@@ -59,3 +59,6 @@ body{background:radial-gradient(ellipse at 50% 20%,#69635b,#302e2c 80%);min-heig
  .cards .film-body,.desk>*{min-width:0;}
  .cards .film h2,.cards .film p{overflow-wrap:anywhere;}
 }
+
+.pagehead>.eyebrow{color:#a82b32;}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 2px #181818;}

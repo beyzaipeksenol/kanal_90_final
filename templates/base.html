@@ -21,9 +21,9 @@
     <div class="book-wrap">
         <main id="book">{% block content %}{% endblock %}</main>
     </div>
-    <div class="page-controls"><a id="prev-page">← Önceki sayfa</a><span id="page-number"></span><a
+    <div class="page-controls" role="navigation" aria-label="Dergi sayfaları"><a id="prev-page">← Önceki sayfa</a><span id="page-number"></span><a
             id="next-page">Sonraki sayfa →</a></div>
-    <dialog id="detail"><button id="close-detail" aria-label="Kapat">×</button>
+    <dialog id="detail" aria-label="İçerik ayrıntısı"><button id="close-detail" aria-label="Kapat">×</button>
         <div id="detail-body"></div>
     </dialog>
     <footer><b>KANAL 90</b><span> Ekran kapanır, hikâyeler kalır. / Sayı 01</span></footer>
