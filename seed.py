@@ -6,6 +6,9 @@ def init():
     DB.parent.mkdir(exist_ok=True)
     with sqlite3.connect(DB) as con:
         con.executescript((ROOT / 'schema.sql').read_text(encoding='utf-8'))
+        columns = {row[1] for row in con.execute('PRAGMA table_info(icerik)')}
+        if 'image_path' not in columns:
+            con.execute('ALTER TABLE icerik ADD COLUMN image_path TEXT')
         if not con.execute('SELECT COUNT(*) FROM icerik').fetchone()[0]:
             con.executemany('INSERT INTO icerik(baslik,aciklama,bilgi) VALUES (?,?,?)', [
                 ('Avrupa Yakası','Nişantaşı çevresinde aile, iş ve arkadaşlık ilişkilerini mizahla anlatan bir sitcom.','2004 · Dizi · Komedi'),

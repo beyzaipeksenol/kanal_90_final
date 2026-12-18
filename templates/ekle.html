@@ -8,10 +8,13 @@
         <p>Hatırladığın yapımı arşivimize ekle. Başlık, kısa tanıtım ve yapım bilgilerini yaz.</p>
         <div class="testbars"></div>
     </aside>
-    <form id="ekle-form"><label for="baslik">01 / Başlık</label><input id="baslik" name="baslik" required><label
+    <form id="ekle-form" enctype="multipart/form-data"><label for="baslik">01 / Başlık</label><input id="baslik" name="baslik" required><label
             for="aciklama">02 / Akılda kalan özellikleri</label><textarea id="aciklama" name="aciklama" rows="5"
             required></textarea><label for="bilgi">03 / Yıl · Dizi/Film · Tür</label><input id="bilgi" name="bilgi"
-            placeholder="2004 · Dizi · Komedi"><button type="submit">Arşive kaydet ↗</button>
+            placeholder="2004 · Dizi · Komedi"><label for="gorsel">04 / Afiş veya fotoğraf (isteğe bağlı)</label>
+        <input id="gorsel" name="gorsel" type="file" accept=".jpg,.jpeg,.png,.webp,.gif">
+        <small>JPG, PNG, WEBP veya GIF; en fazla 8 MB.</small>
+        <button type="submit">Arşive kaydet ↗</button>
         <p id="mesaj" role="status"></p>
     </form>
 </div>{% endblock %}
